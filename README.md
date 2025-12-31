@@ -107,4 +107,4 @@ LlmChatView(
 
 ## Feedback
 
-As you use this package, please [log issues and feature requests](https://github.com/flutter/ai/issues). We want your feedback to make the AI Toolkit as robust and useful as possible!
+As you use this package, please [log issues and feature requests](https://github.com/boardx/boardx-flutter-ai-toolkit.git/issues). We want your feedback to make the AI Toolkit as robust and useful as possible!
